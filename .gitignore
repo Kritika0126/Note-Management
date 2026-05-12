@@ -1,13 +1,23 @@
-# Virtual environment
-venv/
-
-# Backend env file
+﻿# Python / Django
+backend/venv/
 backend/.env
+backend/db.sqlite3
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
 
-# Frontend
+# Node / React
 frontend/node_modules/
 frontend/dist/
-frontend/.env
+frontend/build/
 
-# System files
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
 .DS_Store
+Thumbs.db
